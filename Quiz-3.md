@@ -6,6 +6,6 @@
    - Team 1 NRR = 0.109
    - Team 2 has currently conceded 390 runs in 360 balls.(This includes the runs conceded in 3rd match)
    - Team 2 has scored 250 runs in 240 balls in 2 matches.
-   - Team 3 need to score 110 runs in 120 balls to win the 3rd match
+   - Team 2 need to score 110 runs in 120 balls to win the 3rd match
    - NRR = (Runs scored/Balls faced) – (Runs conceded/Balls bowled)
    - Use precision of 3.
